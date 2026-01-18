@@ -1,0 +1,34 @@
+package OOPS;
+
+class Employee1{
+	private int id ;
+    String name;
+    
+    void setId(int i) {
+    	id=i;
+    }
+    void setName(String n){
+    	name =n;
+    }
+    int getId() {
+    	return id;
+    }
+    String getName(){
+    	return name;
+    }
+}
+
+public class Encapsulation2 {
+	public static void main(String[] args) {
+		Employee1 emp=new Employee1();
+		//emp.id=1
+		
+		emp.setId(4);
+		emp.setName("Rohan");
+		
+		//System.out.println(emp.id);
+		System.out.println(emp.getId());
+		System.out.println(emp.getName());
+	}
+
+}
